@@ -6,7 +6,7 @@ This project builds only a static Pages artifact. It does not include Express, B
 
 ### Cloudflare Pages Git integration settings
 
-- Project name: `king-israr-reigns-cybery` (Cloudflare may add a suffix if unavailable).
+- Project name: `king-reigns-platform` (the requested hostname is `king-reigns-platform.pages.dev`; Cloudflare may report it is unavailable if already claimed).
 - Git provider/repository: this repository, production branch `main`.
 - Root directory: `/`.
 - Framework preset: None.
@@ -15,7 +15,7 @@ This project builds only a static Pages artifact. It does not include Express, B
 - Build environment variable `SKIP_DEPENDENCY_INSTALL`: `1` (the script uses Node built-ins only; do not install the backend's Baileys dependencies in the Pages build).
 - Build environment variable `KING_ISRAR_API_BASE_URL`: the real stable HTTPS backend origin, set separately for Preview and Production. It is public browser configuration, not a secret. The build rejects missing values and URLs containing credentials, paths, queries, or fragments.
 
-With Pages Git integration, Cloudflare deploys the selected production branch on each push and creates previews for other branches. Git integration must be chosen when creating the project; Cloudflare documents that Direct Upload projects cannot later be converted to Git integration. Connect the GitHub App only to this repository. The current local branch has uncommitted changes, so a Git-integrated deployment will not contain this workspace state until those changes are reviewed and intentionally committed/pushed. No changes have been pushed by this preparation.
+With Pages Git integration, Cloudflare deploys the selected production branch on each push and creates previews for other branches. Git integration must be chosen when creating the project; Cloudflare documents that Direct Upload projects cannot later be converted to Git integration. Connect the GitHub App only to this repository. The Pages source and build configuration are committed to `main`; remaining local backend changes are not included in the Pages artifact or this deployment setup.
 
 Cloudflare Pages can provide a stable `*.pages.dev` URL independent of this phone and Termux. That gives the static frontend a stable address; it does not keep the API backend alive. Cloudflare account login and GitHub App authorization are required to create the Pages project and connect the repository. See [Git integration](https://developers.cloudflare.com/pages/get-started/git-integration/), [build configuration](https://developers.cloudflare.com/pages/configuration/build-configuration/), and [Pages limits](https://developers.cloudflare.com/pages/platform/limits/).
 
@@ -27,7 +27,7 @@ For a local build check, set the variable to a currently reachable HTTPS backend
 node scripts/build-pages.js
 ```
 
-Inspect only `pages-dist/`. It must contain the three reviewed frontend assets, `_headers`, and `_redirects`. The build rejects missing, non-HTTPS, reserved placeholder, local, path-bearing, credential-bearing, query-bearing, or fragment-bearing values. Never use a temporary Quick Tunnel URL as the Pages Production API origin. `pages-dist/` is Git-ignored; the build refuses to overwrite an existing artifact.
+Inspect only `pages-dist/`. It must contain the three reviewed frontend assets, `_headers`, and `_redirects`. The build rejects missing, non-HTTPS, reserved placeholder, local, Quick Tunnel, path-bearing, credential-bearing, query-bearing, or fragment-bearing values. `pages-dist/` is Git-ignored; the build refuses to overwrite an existing artifact.
 
 ## Browser-to-backend security
 

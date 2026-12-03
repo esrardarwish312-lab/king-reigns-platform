@@ -29,9 +29,10 @@ function getApiOrigin(value) {
         hostname === "example.org" || hostname.endsWith(".example.org") ||
         hostname === "example.net" || hostname.endsWith(".example.net") ||
         hostname.endsWith(".example") || hostname.endsWith(".invalid") ||
-        hostname === "localhost" || hostname.endsWith(".localhost") || hostname.endsWith(".test");
+        hostname === "localhost" || hostname.endsWith(".localhost") || hostname.endsWith(".test") ||
+        hostname.endsWith(".trycloudflare.com");
     if (reservedPlaceholder) {
-        throw new Error("KING_ISRAR_API_BASE_URL must use a real backend hostname, not a placeholder or local host.");
+        throw new Error("KING_ISRAR_API_BASE_URL must use a stable real backend hostname, not a placeholder, local host, or Quick Tunnel.");
     }
     return parsed.origin;
 }

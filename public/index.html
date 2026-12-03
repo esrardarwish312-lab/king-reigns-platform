@@ -1,792 +1,587 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KING REIGNS BOT</title>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f3f3f3">
+<meta name="description" content="KING ISRAR REIGNS CYBERY WhatsApp control center with secure phone-number pairing codes.">
+<meta name="application-name" content="KING ISRAR REIGNS CYBERY">
+<meta property="og:title" content="KING ISRAR REIGNS CYBERY">
+<title>KING ISRAR REIGNS CYBERY</title>
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- background:#08090c;
- color:#eee;
- font-family:Arial,sans-serif;
-}
-header{
- text-align:center;
- padding:28px 15px;
- background:#0b0c10;
- border-bottom:1px solid #202329;
-}
-.logo{font-size:35px;color:#00e879;font-weight:bold}
-header p{color:#858b91}
-.container{max-width:620px;margin:auto;padding:20px}
-.card{
- background:#111216;
- border:1px solid #292b31;
- border-radius:22px;
- padding:22px;
- margin-bottom:20px;
-}
-h2{color:#00e879;font-size:23px}
-.subtitle{text-align:center;color:#aaa;font-size:18px}
-.server{
- background:#10251f;
- border:1px solid #087a48;
- border-radius:20px;
- padding:20px;
- margin:22px 0;
-}
-.server-top{display:flex;justify-content:space-between;align-items:center}
-.green{color:#00e879}
-.small{color:#aaa;line-height:1.8}
-.buttons{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-button{
- cursor:pointer;
- border:0;
- border-radius:14px;
- padding:16px;
- font-size:16px;
- font-weight:bold;
- color:white;
-}
-.green-btn{
- background:linear-gradient(110deg,#00b95d,#00ed7c);
- color:white;
- width:100%;
- font-size:19px;
- padding:21px;
-}
-.dark-btn{
- background:#10251f;
- border:1px solid #087a48;
-}
-.info{
- background:#10251f;
- border:1px solid #087a48;
- padding:20px;
- border-radius:18px;
- margin:25px 0;
- line-height:1.7;
- color:#aaa;
-}
-label{display:block;margin:22px 0 10px}
-input{
- width:100%;
- padding:19px;
- border-radius:17px;
- border:2px solid #303139;
- background:#202127;
- color:white;
- font-size:17px;
- outline:none;
-}
-input:focus{border-color:#00df70}
-.code{
- background:#090a0e;
- border:1px solid #303139;
- border-radius:18px;
- padding:30px 15px;
- text-align:center;
- color:#888;
- margin-top:18px;
- font-size:18px;
-}
-.channel{
- width:100%;
- margin-top:18px;
- background:#10251f;
- border:1px solid #087a48;
- color:#00e879;
-}
-.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.tile{
- padding:22px 10px;
- text-align:center;
- border-radius:18px;
- background:#17191f;
- border:1px solid #303139;
-}
-.tile .icon{font-size:35px}
-.tile h3{font-size:17px}
-.tile.green-tile{border-color:#087a48;background:#10251f}
-.tile.red-tile{border-color:#85252d;background:#281518}
-.feature{
- display:flex;
- justify-content:space-between;
- align-items:center;
- padding:15px 0;
- border-bottom:1px solid #292b31;
-}
-.feature input{width:22px;height:22px;accent-color:#00df70}
-footer{text-align:center;color:#777;padding:30px}
+:root{color-scheme:light;--page:#f3f3f3;--surface:#fefefe;--surface2:#eeeeee;--ink:#1e1e1e;--muted:#757575;--line:#e1e1e1;--accent:#585858;--accent2:#a4a4a4;--soft:#f0f0f0;--danger:#5f5f5f;--shadow:0 18px 50px #2121210b;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+:root[data-theme=dark]{color-scheme:dark;--page:#151515;--surface:#1e1e1e;--surface2:#282828;--ink:#f1f1f1;--muted:#a9a9a9;--line:#363636;--accent:#acacac;--accent2:#bcbcbc;--soft:#323232;--danger:#a0a0a0;--shadow:0 18px 50px #00000033}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--page);color:var(--ink);font:inherit;font-size:14px;line-height:1.5;min-height:100vh}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.layout{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:244px;padding:28px 18px;background:var(--surface);border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:5}.brand{display:flex;align-items:center;gap:12px;padding:3px 8px 34px}.brand-mark{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;color:white;background:linear-gradient(145deg,#3e3e3e,#636363);box-shadow:0 8px 20px #58585829}.brand-mark svg{width:24px}.brand-name{font-size:12px;letter-spacing:1.35px;font-weight:850}.brand-sub{color:var(--muted);font-size:10px;letter-spacing:1.5px;margin-top:3px}.nav-label{margin:2px 10px 10px;color:var(--muted);font-size:9px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.nav{display:grid;gap:5px}.nav a{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:12px;color:var(--muted);font-size:12px;font-weight:650;transition:background .18s,color .18s}.nav a:hover,.nav a.active{background:var(--soft);color:var(--accent)}.nav svg{width:17px;height:17px;flex:none}.side-bottom{margin-top:auto;padding:15px 12px;border:1px solid var(--line);border-radius:14px;background:var(--page)}.side-bottom strong{display:block;font-size:11px}.side-bottom span{display:flex;align-items:center;gap:7px;margin-top:5px;color:var(--muted);font-size:10px}.dot{width:7px;height:7px;background:#a8a8a8;border-radius:50%}.dot.online{background:#7a7a7a;box-shadow:0 0 0 4px #7a7a7a18}.main{margin-left:244px;max-width:1560px;padding:0 38px 52px}.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);margin-bottom:30px}.crumb{font-size:11px;color:var(--muted)}.crumb strong{color:var(--ink);font-weight:700}.top-actions{display:flex;align-items:center;gap:12px}.account-pill,.theme-btn{display:flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font-size:11px}.theme-btn{width:38px;height:38px;justify-content:center;padding:0}.theme-btn svg{width:17px}.account-dot{width:8px;height:8px;border-radius:50%;background:var(--accent2)}.content{max-width:1180px;margin:0 auto}.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin:13px 0 27px}.brand-hero{position:relative;isolation:isolate;display:grid;place-items:center;min-height:clamp(360px,61vh,650px);margin:0 0 24px;padding:48px 22px;overflow:hidden;border:1px solid #4e4e4e;border-radius:24px;background:radial-gradient(ellipse at 50% 46%,#343434 0%,#1f1f1f 42%,#131313 100%);color:#f6f6f6;text-align:center;box-shadow:0 28px 80px #1f1f1f24}.brand-hero:before,.brand-hero:after{position:absolute;z-index:-1;content:"";pointer-events:none}.brand-hero:before{width:min(62vw,560px);aspect-ratio:1;border:1px solid #bdbdbd24;border-radius:50%;box-shadow:0 0 80px #a8a8a812,inset 0 0 80px #a8a8a80a;animation:brand-orbit 12s ease-in-out infinite alternate}.brand-hero:after{inset:0;background:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:48px 48px;opacity:.16;mask-image:linear-gradient(transparent,#000000 25%,#000000 80%,transparent)}.brand-hero-content{max-width:100%;animation:brand-arrive .8s ease-out both}.brand-kicker{display:inline-flex;align-items:center;gap:9px;margin-bottom:22px;color:#bfbfbf;font-size:clamp(9px,1.1vw,11px);font-weight:750;letter-spacing:.24em;text-transform:uppercase}.brand-kicker:before,.brand-kicker:after{width:22px;height:1px;background:#b1b1b1;content:""}.brand-title{margin:0;color:#f9f9f9;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:clamp(34px,7.5vw,104px);font-weight:800;line-height:.95;letter-spacing:-.035em;text-wrap:balance;text-shadow:0 0 22px #bdbdbd26,0 0 64px #ababab24}.brand-title span{display:block;background:linear-gradient(100deg,#f9f9f9 18%,#d4d4d4 52%,#d1d1d1 82%);-webkit-background-clip:text;background-clip:text;color:transparent}.brand-caption{margin:22px 0 0;color:#bebebe;font-size:clamp(11px,1.35vw,14px);letter-spacing:.06em}.brand-accent{width:44px;height:2px;margin:22px auto 0;border-radius:2px;background:#bfbfbf;box-shadow:0 0 18px #bfbfbf99}@keyframes brand-orbit{from{transform:scale(.92);opacity:.55}to{transform:scale(1.06);opacity:1}}@keyframes brand-arrive{from{transform:translateY(10px);opacity:0}to{transform:translateY(0);opacity:1}}
+.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:850}.hero h1{margin:8px 0 6px;font-size:clamp(27px,4vw,41px);line-height:1.08;letter-spacing:-1.5px}.hero p{max-width:630px;margin:0;color:var(--muted);font-size:13px}.hero-tag{flex:none;padding:10px 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:10px;color:var(--muted)}.hero-tag b{color:var(--accent);font-weight:750}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-bottom:22px}.stat,.panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.stat{padding:17px 18px}.stat-label{font-size:10px;letter-spacing:.35px;color:var(--muted);font-weight:700}.stat-value{margin-top:8px;font-size:24px;font-weight:780;letter-spacing:-.6px}.stat-foot{margin-top:4px;font-size:10px;color:var(--muted)}.grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(280px,.7fr);gap:16px;margin:0 0 18px}.panel{padding:22px}.panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:18px}.panel h2{margin:0;font-size:16px;letter-spacing:-.2px}.panel-lead{margin:5px 0 0;color:var(--muted);font-size:11px}.section-kicker{margin-bottom:5px;color:var(--accent);font-size:9px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}.status-pill{display:inline-flex;align-items:center;gap:7px;padding:7px 10px;border-radius:999px;background:var(--surface2);font-size:10px;font-weight:750;color:var(--muted);white-space:nowrap}.status-pill.good{background:var(--soft);color:var(--accent)}.status-pill.bad{color:var(--danger);background:color-mix(in srgb,var(--danger) 9%,var(--surface))}.status-pill .dot{width:6px;height:6px}.connect-form{display:grid;gap:14px}.field-label{display:block;margin-bottom:7px;font-size:10px;font-weight:750}.field label{display:block;margin-bottom:7px;font-size:10px;font-weight:750}.field input,.field select{width:100%;min-height:45px;padding:11px 13px;border:1px solid var(--line);border-radius:11px;background:var(--page);color:var(--ink);outline:0}.field input:focus,.field select:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 13%,transparent)}.field-hint{margin-top:6px;font-size:10px;color:var(--muted)}.pair-options{display:grid;grid-template-columns:1fr 1fr;gap:9px}.mode-btn{border:1px solid var(--line);border-radius:11px;background:var(--surface);padding:11px;color:var(--muted);font-size:11px;font-weight:750}.mode-btn[aria-pressed=true]{border-color:var(--accent);background:var(--soft);color:var(--accent)}.consent{display:flex;align-items:flex-start;gap:10px;padding:12px;border-radius:12px;background:var(--surface2);color:var(--muted);font-size:10px}.consent input{margin:2px 0 0;accent-color:var(--accent)}.primary-btn{min-height:47px;border:0;border-radius:12px;background:var(--accent);color:white;padding:12px 16px;font-size:11px;font-weight:800;letter-spacing:.15px;transition:transform .16s,opacity .16s}.primary-btn:hover{transform:translateY(-1px)}.primary-btn:disabled{opacity:.55;cursor:wait}.session-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.session-actions button[hidden]{display:none}.pair-result{margin-top:16px;padding:14px;border:1px solid var(--line);border-radius:13px;background:var(--page)}.pair-result[hidden]{display:none}.pair-result-title{font-size:11px;font-weight:800}.pair-result-copy{margin-top:4px;color:var(--muted);font-size:10px}.pair-code{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;padding:13px;border-radius:10px;background:var(--surface);border:1px dashed var(--accent)}.pair-code strong{font:800 20px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:2px;color:var(--accent);overflow-wrap:anywhere}.small-btn{border:1px solid var(--line);border-radius:9px;padding:8px 10px;background:var(--surface);color:var(--ink);font-size:10px;font-weight:700}.steps{display:grid;gap:13px}.step{display:flex;gap:11px;align-items:flex-start}.step-number{width:25px;height:25px;flex:none;display:grid;place-items:center;border-radius:9px;background:var(--soft);color:var(--accent);font-size:10px;font-weight:850}.step strong{display:block;font-size:11px}.step p{margin:3px 0 0;color:var(--muted);font-size:10px}.divider{height:1px;background:var(--line);margin:16px 0}.note{padding:12px 13px;border-left:3px solid var(--accent2);border-radius:0 9px 9px 0;background:var(--surface2);color:var(--muted);font-size:10px;line-height:1.6}.section{margin:26px 0}.section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:0 2px 13px}.section-heading h2{margin:0;font-size:18px;letter-spacing:-.5px}.section-heading p{margin:4px 0 0;color:var(--muted);font-size:11px}.server-meta{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:10px}.activity-list{display:grid;gap:0}.activity-item{display:grid;grid-template-columns:10px minmax(0,1fr) auto;gap:12px;align-items:start;padding:13px 2px;border-bottom:1px solid var(--line)}.activity-item:last-child{border-bottom:0}.activity-mark{width:8px;height:8px;margin-top:5px;border-radius:50%;background:var(--accent)}.activity-name{font-size:11px;font-weight:750}.activity-meta{margin-top:3px;color:var(--muted);font-size:10px}.activity-time{color:var(--muted);font-size:9px;white-space:nowrap}.empty-state{padding:17px 0;color:var(--muted);font-size:11px}.command-tools{display:grid;grid-template-columns:minmax(180px,1fr) auto;gap:12px;margin-bottom:14px}.search{min-height:40px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);outline:0}.filters{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}.filter-btn{border:1px solid var(--line);border-radius:999px;padding:7px 10px;background:var(--surface);color:var(--muted);font-size:9px;font-weight:700}.filter-btn.active{border-color:var(--accent);background:var(--soft);color:var(--accent)}.command-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.command-card{padding:14px;border:1px solid var(--line);border-radius:13px;background:var(--surface)}.command-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.command-code{font:750 12px ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--accent)}.command-category{font-size:8px;font-weight:750;color:var(--muted);padding:4px 7px;border-radius:999px;background:var(--surface2)}.command-desc{min-height:34px;margin:10px 0;color:var(--muted);font-size:10px}.copy-btn{border:0;background:transparent;padding:3px 0;color:var(--accent);font-size:9px;font-weight:800}.device-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.device-item{padding:13px;border:1px solid var(--line);border-radius:12px;background:var(--page)}.device-label{color:var(--muted);font-size:9px;font-weight:750;text-transform:uppercase;letter-spacing:.7px}.device-value{margin-top:6px;font-size:11px;font-weight:700;overflow-wrap:anywhere}.privacy-note{margin-top:13px;color:var(--muted);font-size:10px}.developer-card{display:flex;align-items:center;gap:16px}.developer-mark{width:52px;height:52px;display:grid;place-items:center;flex:none;border-radius:16px;background:var(--soft);color:var(--accent)}.developer-mark svg{width:26px}.developer-card h3{margin:0;font-size:14px}.developer-card p{margin:4px 0 0;color:var(--muted);font-size:10px}.footer{padding:24px 4px 0;color:var(--muted);font-size:9px;text-align:center}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:1050px){.main{padding:0 25px 48px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.command-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.brand-hero{min-height:clamp(245px,36vh,310px);border-radius:19px;padding:24px 14px}.brand-title{font-size:clamp(30px,9vw,68px);letter-spacing:-.035em}.brand-kicker{margin-bottom:14px}.brand-caption{margin-top:15px}.brand-accent{margin-top:14px}.brand-hero:before{width:min(86vw,440px)}.sidebar{inset:auto 0 0;width:auto;height:66px;padding:6px 8px calc(6px + env(safe-area-inset-bottom));border-right:0;border-top:1px solid var(--line);background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(14px)}.brand,.nav-label,.side-bottom{display:none}.nav{height:100%;display:flex;justify-content:space-around;gap:2px}.nav a{flex:1;display:flex;flex-direction:column;justify-content:center;gap:2px;padding:5px 2px;border-radius:10px;font-size:8px}.nav svg{width:17px;height:17px}.main{margin:0;padding:0 16px calc(88px + env(safe-area-inset-bottom))}.topbar{height:65px;margin-bottom:22px}.hero{display:block;margin:5px 0 19px}.hero-tag{display:inline-flex;margin-top:14px}.stats{gap:9px}.stat{padding:13px}.stat-value{font-size:20px}.grid{grid-template-columns:1fr;gap:12px}.panel{padding:17px}.command-tools{grid-template-columns:1fr}.filters{justify-content:flex-start}.device-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.command-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-heading{align-items:flex-start}.server-meta{font-size:9px}}
+@media(max-width:390px){.account-pill{font-size:9px;padding:8px}.hero h1{font-size:30px}.command-grid{grid-template-columns:1fr}.pair-code strong{font-size:17px}.panel-head{gap:8px}}
+@media(prefers-reduced-motion:reduce){.brand-hero-content,.brand-hero:before{animation:none!important}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
-.dashboard-title{
- text-align:center;
- margin:35px 0 20px;
- color:#00e879;
-}
-.feature-card{
- background:#111216;
- border:1px solid #292b31;
- border-radius:18px;
- padding:18px;
- margin-bottom:14px;
-}
-.feature-row{
- display:flex;
- justify-content:space-between;
- align-items:center;
- gap:12px;
-}
-.feature-name{font-weight:bold;font-size:17px}
-.feature-desc{color:#999;font-size:13px;margin-top:7px}
-.switch{
- width:48px;
- height:26px;
- position:relative;
- flex-shrink:0;
-}
-.switch input{display:none}
-.slider{
- position:absolute;
- inset:0;
- background:#383a40;
- border-radius:20px;
- cursor:pointer;
- transition:.2s;
-}
-.slider:before{
- content:"";
- position:absolute;
- width:20px;
- height:20px;
- left:3px;
- top:3px;
- background:white;
- border-radius:50%;
- transition:.2s;
-}
-.switch input:checked + .slider{background:#00c96b}
-.switch input:checked + .slider:before{transform:translateX(22px)}
-.prototype-note{
- color:#aaa;
- background:#10251f;
- border:1px solid #087a48;
- border-radius:12px;
- padding:13px;
- font-size:13px;
- line-height:1.6;
-}
-
-
-.auth-card{background:#111216;border:1px solid #087a48;border-radius:22px;padding:22px;margin-bottom:20px}
-.auth-card h2{text-align:center}
-.auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0}
-.auth-tabs button{background:#202127;border:1px solid #087a48}
-.auth-tabs button.active{background:#087a48}
-.auth-message{text-align:center;color:#00e879;min-height:24px;margin-top:12px}
-.auth-user{color:#00e879;text-align:center;margin:12px 0}
-
+:root,:root[data-theme=dark]{color-scheme:dark;--page:#050505;--surface:#101010;--surface2:#181818;--ink:#f0f0f0;--muted:#9d9d9d;--line:#282828;--accent:#aeaeae;--accent2:#aeaeae;--soft:#1d1d1d;--danger:#949494;--shadow:0 20px 55px #00000099}
+:root[data-theme=light]{color-scheme:light;--page:#f3f3f3;--surface:#fefefe;--surface2:#eeeeee;--ink:#1e1e1e;--muted:#757575;--line:#e1e1e1;--accent:#585858;--accent2:#a4a4a4;--soft:#f0f0f0;--danger:#5f5f5f;--shadow:0 18px 50px #2121210b}
+html{background:#050505;scrollbar-color:#444444 #080808}
+body{background:var(--page)}
+.sidebar{background:#080808;border-color:#252525;box-shadow:10px 0 36px #00000055}
+.brand-mark{color:#090909;background:linear-gradient(145deg,#c5c5c5,#848484);box-shadow:0 7px 24px #aeaeae26}
+.brand-sub,.nav-label{color:#848484}
+.nav a{border:1px solid transparent}
+.nav a:hover,.nav a.active{background:#191919;border-color:#323232;color:#c5c5c5}
+.side-bottom{background:#101010;border-color:#2b2b2b}
+.topbar{border-color:#252525}
+.account-pill,.theme-btn{background:#101010;border-color:#2d2d2d;color:#e5e5e5}
+.theme-btn:hover{border-color:#747474;color:#c5c5c5}
+.account-dot{background:#aeaeae}
+.brand-hero{border-color:#3d3d3d;background:radial-gradient(ellipse at 50% 43%,#141414 0%,#0e0e0e 43%,#050505 82%);box-shadow:0 30px 90px #000000bb,inset 0 1px #ffffff08}
+.brand-hero:before{border-color:#aeaeae25;box-shadow:0 0 90px #aeaeae10,inset 0 0 90px #aeaeae09}
+.brand-hero:after{background:linear-gradient(#aeaeae08 1px,transparent 1px),linear-gradient(90deg,#aeaeae08 1px,transparent 1px);opacity:.2}
+.brand-kicker{color:#b6b6b6}
+.brand-kicker:before,.brand-kicker:after{background:#757575}
+.brand-title{color:#f1f1f1;text-shadow:0 0 24px #aeaeae1c,0 0 70px #aeaeae10}
+.brand-title span{background:linear-gradient(100deg,#e6e6e6 8%,#aeaeae 50%,#e1e1e1 88%);-webkit-background-clip:text;background-clip:text}
+.brand-caption{color:#a4a4a4}
+.brand-accent{background:#aeaeae;box-shadow:0 0 17px #aeaeae66}
+.stat,.panel{background:linear-gradient(145deg,#121212,#0d0d0d);border-color:#272727;box-shadow:0 14px 38px #00000077,inset 0 1px #ffffff05}
+.stat:hover,.panel:hover{border-color:#353535}
+.stat-value{color:#e9e9e9}
+.section-kicker,.command-code{color:#aeaeae}
+.status-pill{background:#191919;color:#adadad}
+.status-pill.good{background:#1e1e1e;color:#bbbbbb}
+.status-pill.bad{color:#a7a7a7;background:#191919}
+.field input,.field select,.search{background:#0b0b0b;border-color:#2e2e2e;color:#f0f0f0}
+.field input:focus,.field select:focus,.search:focus{border-color:#aeaeae;box-shadow:0 0 0 3px #aeaeae18}
+.mode-btn,.small-btn,.filter-btn{background:#141414;border-color:#2e2e2e;color:#bbbbbb;transition:background .18s,border-color .18s,color .18s,transform .18s}
+.mode-btn:hover,.small-btn:hover,.filter-btn:hover{border-color:#616161;color:#d1d1d1}
+.mode-btn[aria-pressed=true],.filter-btn.active{border-color:#717171;background:#1f1f1f;color:#c5c5c5}
+.consent,.note{background:#161616;color:#bcbcbc}
+.consent input{accent-color:#aeaeae}
+.primary-btn{background:linear-gradient(135deg,#c4c4c4,#9a9a9a);color:#111111;box-shadow:0 7px 22px #aeaeae1e}
+.primary-btn:hover{background:linear-gradient(135deg,#d6d6d6,#adadad);box-shadow:0 10px 28px #aeaeae30}
+.pair-result,.device-item,.side-bottom{background:#101010;border-color:#2a2a2a}
+.pair-code{background:#0a0a0a;border-color:#717171}
+.pair-code strong,.copy-btn{color:#bebebe}
+.small-btn{color:#e1e1e1}
+.step-number,.developer-mark{background:#1d1d1d;color:#bcbcbc}
+.activity-item{border-color:#252525}
+.activity-mark{background:#aeaeae;box-shadow:0 0 12px #aeaeae40}
+.command-card{background:#101010;border-color:#2a2a2a;transition:transform .18s,border-color .18s,box-shadow .18s}
+.command-card:hover{transform:translateY(-2px);border-color:#525252;box-shadow:0 12px 28px #00000077}
+.command-category{background:#1b1b1b;color:#aeaeae}
+.copy-btn:hover{color:#d2d2d2}
+.device-item{background:#0c0c0c}
+.developer-mark{border:1px solid #373737}
+.footer{color:#818181}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #aeaeae;outline-offset:3px}
+@media(max-width:760px){.sidebar{background:#090909f2;border-color:#262626}.main{padding-left:14px;padding-right:14px}.main{padding-bottom:calc(128px + env(safe-area-inset-bottom))}.topbar{border-color:#262626}.brand-hero{min-height:clamp(245px,36vh,310px);padding:24px 14px;background:radial-gradient(ellipse at 50% 42%,#141414 0%,#0c0c0c 52%,#050505 88%)}.brand-title{font-size:clamp(30px,9vw,68px);letter-spacing:-.035em}.brand-kicker{margin-bottom:14px}.brand-caption{margin-top:15px}.brand-accent{margin-top:14px}.panel{border-radius:16px}.stat{border-radius:14px}}
+@media(prefers-reduced-motion:reduce){.brand-hero:before,.brand-hero-content{animation:none!important}.command-card:hover,.primary-btn:hover{transform:none}}
 </style>
 </head>
-
 <body>
+<div class="layout">
+<aside class="sidebar" aria-label="Primary navigation">
+  <a class="brand" href="#overview" aria-label="KING ISRAR REIGNS CYBERY home">
+    <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m3 18 1.6-10 4.3 4.2L12 5l3.1 7.2L19.4 8 21 18H3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M5 21h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+    <span><span class="brand-name">KING ISRAR</span><span class="brand-sub">REIGNS CYBERY</span></span>
+  </a>
+  <div class="nav-label">Workspace</div>
+  <nav class="nav">
+    <a class="active" href="#overview" data-nav><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="14" y="3" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="14" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.6"/><rect x="14" y="14" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.6"/></svg>Overview</a>
+    <a href="#connect" data-nav><svg viewBox="0 0 24 24" fill="none"><path d="M8 12a4 4 0 0 1 4-4h3a4 4 0 0 1 0 8h-3m4-4a4 4 0 0 1-4 4H9a4 4 0 0 1 0-8h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Connect</a>
+    <a href="#commands" data-nav><svg viewBox="0 0 24 24" fill="none"><path d="M5 5h14M5 12h14M5 19h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="5" r="1.5" fill="currentColor"/><circle cx="15" cy="12" r="1.5" fill="currentColor"/><circle cx="10" cy="19" r="1.5" fill="currentColor"/></svg>Commands</a>
+    <a href="#activity" data-nav><svg viewBox="0 0 24 24" fill="none"><path d="M4 13h4l2.2-7 3.6 12 2.2-6H20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Activity</a>
+    <a href="#device" data-nav><svg viewBox="0 0 24 24" fill="none"><rect x="5" y="2.8" width="14" height="18.4" rx="2.6" stroke="currentColor" stroke-width="1.6"/><path d="M10 18h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Device</a>
+    <a href="#developer" data-nav><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.3" stroke="currentColor" stroke-width="1.6"/><path d="M5 20c.7-3.4 3.2-5.2 7-5.2s6.3 1.8 7 5.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>About</a>
+  </nav>
+  <div class="side-bottom"><strong>Backend service</strong><span><i class="dot" id="sideApiDot"></i><span id="sideApiText">Checking connection…</span></span></div>
+</aside>
 
-<header>
- <div class="logo">👑 KING REIGNS BOT</div>
- <p>WhatsApp Bot Control Platform</p>
-</header>
-
-<main class="container">
-
- <section class="auth-card" id="simpleConnectCard">
-  <h2>👑 KING REIGNS</h2>
-  <p class="subtitle">Connect your WhatsApp in a few simple steps.</p>
-
-  <div class="info">
-    <h3 style="color:#00e879">📱 Simple Setup</h3>
-    <p class="small">1. Enter your own WhatsApp number below.</p>
-    <p class="small">2. Confirm that you own or are authorized to manage the account.</p>
-    <p class="small">3. Tap Connect to receive your pairing code.</p>
-  </div>
-</section>
-
-
- <div class="card">
-  <h2 style="text-align:center">KING REIGNS</h2>
-  <p class="subtitle">Generate Your Pairing Code</p>
-
-  <div class="server">
-   <div class="server-top">
-    <div>
-     <h3>🖥️ Server 1</h3>
-     <p class="small"><span class="green">●</span> Active: <span id="serverStatus">Checking...</span></p>
-     <p class="small">👥 Connected Users: <span id="connectedUsers">0</span></p>
-    <p class="small">👥 User Limit: <span id="userLimit">30</span></p>
-    <p class="small">🟢 Available Slots: <span id="availableSlots">30</span></p>
+<main class="main">
+  <header class="topbar">
+    <div class="crumb">KING ISRAR REIGNS CYBERY <span aria-hidden="true">/</span> <strong>Control center</strong></div>
+    <div class="top-actions">
+      <div class="account-pill"><i class="account-dot"></i><span id="accountStatus">Browser session</span></div>
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch color theme" title="Switch color theme">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
     </div>
-    <button class="dark-btn" onclick="document.getElementById('serverDialog').showModal()">Change</button>
-   </div>
+  </header>
+
+  <div class="content">
+    <section id="overview">
+      <div class="brand-hero" aria-labelledby="brandTitle">
+        <div class="brand-hero-content">
+          <div class="brand-kicker">KING ISRAR REIGNS CYBERY · WHATSAPP PLATFORM</div>
+          <h1 class="brand-title" id="brandTitle">KING ISRAR <span>REIGNS CYBERY</span></h1>
+          <p class="brand-caption">A refined command space for your connected world.</p>
+          <div class="brand-accent" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="stats" aria-label="Live service overview">
+        <article class="stat"><div class="stat-label">Backend</div><div class="stat-value" id="serverStatus">Checking</div><div class="stat-foot" id="serverLatency">Measuring response…</div></article>
+        <article class="stat"><div class="stat-label">Connected WhatsApp sessions</div><div class="stat-value" id="connectedSessions">—</div><div class="stat-foot">Live state from this instance</div></article>
+        <article class="stat"><div class="stat-label">Waiting for confirmation</div><div class="stat-value" id="pendingSessions">—</div><div class="stat-foot">Current Baileys pairing state</div></article>
+        <article class="stat"><div class="stat-label">Capacity</div><div class="stat-value" id="capacityValue">Not configured</div><div class="stat-foot" id="capacityFoot">Existing safety guard remains active</div></article>
+      </div>
+    </section>
+
+    <section class="grid" id="connect">
+      <article class="panel">
+        <div class="panel-head"><div><div class="section-kicker">Secure setup</div><h2>Connect a WhatsApp account</h2><p class="panel-lead">Connect using a phone-number pairing code from WhatsApp.</p></div><span class="status-pill" id="pairStatus"><i class="dot"></i>Not connected</span></div>
+        <form class="connect-form" id="pairForm">
+          <div class="field"><label for="phone">WhatsApp phone number</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+93 700 123 456" maxlength="24" required><div class="field-hint">Include your country code. Only connect an account you own or are authorized to manage.</div></div>
+          <div class="field" id="customCodeWrap"><label for="customCode">Custom pairing code <span style="color:var(--muted);font-weight:500">· optional</span></label><input id="customCode" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" maxlength="8" placeholder="8 letters or numbers"><div class="field-hint">WhatsApp requires exactly 8 characters.</div></div>
+          <label class="consent"><input id="consent" type="checkbox" required><span>I own this WhatsApp account or have permission to connect it. I understand the platform will create and store its WhatsApp session on the bot server.</span></label>
+          <button class="primary-btn" id="pairSubmit" type="submit">Request pairing code</button>
+        </form>
+        <div class="session-actions" id="sessionActions" hidden>
+          <button class="small-btn" id="disconnectSession" type="button">Disconnect bot</button>
+          <button class="small-btn" id="reconnectSession" type="button" hidden>Reconnect bot</button>
+        </div>
+        <div class="pair-result" id="pairResult" role="status" aria-live="polite" hidden>
+          <div class="pair-result-title" id="pairResultTitle">Pairing request</div><div class="pair-result-copy" id="pairResultCopy"></div>
+          <div class="pair-code" id="pairCode" hidden><strong id="codeValue"></strong><button class="small-btn" id="copyCode" type="button">Copy</button></div>
+        </div>
+      </article>
+
+      <aside class="panel">
+        <div class="panel-head"><div><div class="section-kicker">On your phone</div><h2>Pairing instructions</h2><p class="panel-lead">Keep this page open until WhatsApp confirms the link.</p></div></div>
+        <div class="steps">
+          <div class="step"><span class="step-number">01</span><div><strong>Open WhatsApp</strong><p>Use the account on the phone number entered here.</p></div></div>
+          <div class="step"><span class="step-number">02</span><div><strong>Open Linked devices</strong><p>Choose Settings → Linked devices → Link a device.</p></div></div>
+          <div class="step"><span class="step-number">03</span><div><strong>Complete the link</strong><p>Choose “Link with phone number” and enter the pairing code shown here.</p></div></div>
+        </div>
+        <div class="divider"></div>
+        <div class="note">Pairing codes are returned only to the requesting browser session. They are not written to the activity feed.</div>
+        <div class="divider"></div>
+        <div class="server-meta"><i class="dot" id="clusterDot"></i><span id="clusterStatus">Checking instance configuration…</span></div>
+      </aside>
+    </section>
+
+    <section class="section" id="commands">
+      <div class="section-heading"><div><div class="section-kicker">Command center</div><h2>Supported commands</h2><p>Only commands implemented in the running bot are listed.</p></div></div>
+      <div class="command-tools"><input class="search" id="commandSearch" type="search" placeholder="Search commands" aria-label="Search supported commands"><div class="filters" id="commandFilters" aria-label="Command categories"></div></div>
+      <div class="command-grid" id="commandList"></div><div class="empty-state" id="commandEmpty" hidden>No implemented commands match this category yet.</div>
+    </section>
+
+    <section class="section" id="activity">
+      <div class="section-heading"><div><div class="section-kicker">Live system events</div><h2>Recent activity</h2><p>Private identifiers and pairing data are excluded.</p></div><span class="status-pill" id="activityLive"><i class="dot"></i>Updating</span></div>
+      <article class="panel"><div id="activityFeed" class="activity-list"></div><div class="empty-state" id="activityEmpty">Activity appears after a connection request.</div></article>
+    </section>
+
+    <section class="section" id="device">
+      <div class="section-heading"><div><div class="section-kicker">Local diagnostics</div><h2>This device</h2><p>Read in your browser. These values are not sent to the backend.</p></div></div>
+      <article class="panel"><div class="device-grid">
+        <div class="device-item"><div class="device-label">Browser</div><div class="device-value" id="deviceBrowser">Available in browser</div></div>
+        <div class="device-item"><div class="device-label">Platform</div><div class="device-value" id="devicePlatform">Not shared</div></div>
+        <div class="device-item"><div class="device-label">Screen</div><div class="device-value" id="deviceScreen">—</div></div>
+        <div class="device-item"><div class="device-label">Battery</div><div class="device-value" id="deviceBattery">Not available</div></div>
+        <div class="device-item"><div class="device-label">Network</div><div class="device-value" id="deviceNetwork">Checking…</div></div>
+        <div class="device-item"><div class="device-label">API response</div><div class="device-value" id="deviceLatency">—</div></div>
+        <div class="device-item"><div class="device-label">API status</div><div class="device-value" id="developerApiStatus">Checking…</div></div>
+      </div><p class="privacy-note">Public IP lookup is not used. Battery information is shown only if this browser exposes it.</p></article>
+    </section>
+
+    <section class="section" id="developer">
+      <div class="section-heading"><div><div class="section-kicker">Platform identity</div><h2>Developer hub</h2><p>Official contact links are shown only after they are verified.</p></div></div>
+      <article class="panel developer-card"><div class="developer-mark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m3 18 1.6-10 4.3 4.2L12 5l3.1 7.2L19.4 8 21 18H3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M5 21h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><h3>KING ISRAR REIGNS CYBERY</h3><p>Independent platform identity. No unverified social or WhatsApp contacts are linked here.</p></div></article>
+    </section>
+    <footer class="footer">KING ISRAR REIGNS CYBERY · WhatsApp session tools · Use only accounts you own or are authorized to manage.</footer>
   </div>
-
-  <div class="info">
-   <h3 style="color:#00e879">🟢 Quick Setup</h3>
-   Server selection is automatic. Enter your own WhatsApp number to request a pairing code. Only connect an account you own or are authorized to manage.
-  </div>
-
-  <label>WhatsApp Number</label>
-  <input id="phone" type="tel" placeholder="+937XXXXXXXX">
-
-  <p class="small">💡 Include your country code (e.g. +93 for Afghanistan). Never enter someone else’s number without permission.</p>
-
-  <label class="small">
-        <input type="checkbox" id="consent">
-        I own this WhatsApp account and agree to connect it. I understand that my phone number and connection status may be visible to the platform owner.
-        </label>
-        <button class="green-btn" onclick="connectBot()">🔑 Generate Pair Code</button>
-
-  <div class="code" id="code">
-   Your pairing code will appear here
-  </div>
-
-
-  <button class="channel" onclick="alert('WhatsApp Channel link will be added later.')">
-   ☎ Join Our WhatsApp Channel
-  </button>
- </div>
-
- <div class="tiles">
-  <div class="tile red-tile">
-   <div class="icon">⚠️</div>
-   <h3>WhatsApp Ban</h3>
-   <p class="small">Account Help</p>
-  </div>
-  <div class="tile green-tile">
-   <div class="icon">🛡️</div>
-   <h3>WhatsApp Unban</h3>
-   <p class="small">Account Support</p>
-  </div>
- </div>
-
- 
-
-
-
-<h2 class="dashboard-title">👑 FEATURES DASHBOARD</h2>
-
-<div class="prototype-note">
- ⚙️ Feature controls preview — these switches are saved in this browser.
- They do not control WhatsApp until the secure backend is connected.
-</div>
-
-<div id="featuresDashboard">
-
- <div class="feature-card">
-  <div class="feature-row">
-   <div>
-    <div class="feature-name">🤖 AI Assistant</div>
-    <div class="feature-desc">AI replies when a message starts with AI.</div>
-   <button class="dark-btn" style="margin-top:12px;width:100%"
-   onclick="document.getElementById('aiSettingsDialog').showModal()">
-   ⚙️ AI Settings
-   </button>
-
-   </div>
-   <label class="switch">
-    <input type="checkbox" data-feature="ai">
-    <span class="slider"></span>
-   </label>
-  </div>
- </div>
-
- <div class="feature-card">
-  <div class="feature-row">
-   <div>
-    <div class="feature-name">💬 Auto Reply</div>
-    <div class="feature-desc">Automatic replies to incoming messages.</div>
-    <button class="dark-btn" style="margin-top:12px;width:100%"
-    onclick="document.getElementById('autoReplyDialog').showModal()">
-    ⚙️ Auto Reply Settings
-    </button>
-
-   </div>
-   <label class="switch">
-    <input type="checkbox" data-feature="autoreply">
-    <span class="slider"></span>
-   </label>
-  </div>
- </div>
-
- <div class="feature-card">
-  <div class="feature-row">
-   <div>
-    <div class="feature-name">👋 Welcome Message</div>
-    <div class="feature-desc">Welcome message for new users.</div>
-    <button class="dark-btn" style="margin-top:12px;width:100%"
-    onclick="document.getElementById('welcomeDialog').showModal()">
-    ⚙️ Welcome Settings
-    </button>
-
-   </div>
-   <label class="switch">
-    <input type="checkbox" data-feature="welcome">
-    <span class="slider"></span>
-   </label>
-  </div>
- </div>
-
- <div class="feature-card">
-  <div class="feature-row">
-   <div>
-    <div class="feature-name">🔗 Anti-Link</div>
-    <div class="feature-desc">Group link moderation settings.</div>
-    <button class="dark-btn" style="margin-top:12px;width:100%"
-    onclick="document.getElementById('antiLinkDialog').showModal()">
-    ⚙️ Anti-Link Settings
-    </button>
-
-   </div>
-   <label class="switch">
-    <input type="checkbox" data-feature="antilink">
-    <span class="slider"></span>
-   </label>
-  </div>
- </div>
-
- <div class="feature-card">
-  <div class="feature-row">
-   <div>
-    <div class="feature-name">🛡️ Anti-Spam</div>
-    <div class="feature-desc">Spam protection settings.</div>
-    <button class="dark-btn" style="margin-top:12px;width:100%"
-    onclick="document.getElementById('antiSpamDialog').showModal()">
-    ⚙️ Anti-Spam Settings
-    </button>
-
-   </div>
-   <label class="switch">
-    <input type="checkbox" data-feature="antispam">
-    <span class="slider"></span>
-   </label>
-  </div>
- </div>
-
-</div>
-
-
-<dialog id="aiSettingsDialog" style="
- background:#111216;color:#eee;border:1px solid #087a48;
- border-radius:18px;padding:24px;width:90%;max-width:420px;
-">
- <h2>🤖 AI Assistant Settings</h2>
-
- <label>🌐 Reply Language</label>
- <select id="aiLanguage" style="width:100%;padding:14px;background:#202127;color:white;border:1px solid #303139;border-radius:12px">
-  <option value="same">Same as incoming message</option>
-  <option value="pashto">Pashto</option>
-  <option value="dari">Dari</option>
-  <option value="english">English</option>
- </select>
-
- <label>💬 Reply Style</label>
- <select id="aiStyle" style="width:100%;padding:14px;background:#202127;color:white;border:1px solid #303139;border-radius:12px">
-  <option value="friendly">Friendly</option>
-  <option value="short">Short</option>
-  <option value="formal">Formal</option>
- </select>
-
- <button class="green-btn" style="margin-top:20px" onclick="saveAISettings()">
- Save Settings
- </button>
-
- <button class="dark-btn" style="width:100%;margin-top:10px"
- onclick="document.getElementById('aiSettingsDialog').close()">
- Close
- </button>
-</dialog>
-
-<script>
-function loadAISettings(){
- document.getElementById("aiLanguage").value =
-  localStorage.getItem("king_reigns_ai_language") || "same";
- document.getElementById("aiStyle").value =
-  localStorage.getItem("king_reigns_ai_style") || "friendly";
-}
-
-function saveAISettings(){
- localStorage.setItem(
-  "king_reigns_ai_language",
-  document.getElementById("aiLanguage").value
- );
- localStorage.setItem(
-  "king_reigns_ai_style",
-  document.getElementById("aiStyle").value
- );
- alert("AI settings saved in this browser!");
- document.getElementById("aiSettingsDialog").close();
-}
-
-loadAISettings();
-</script>
-
-
-<dialog id="autoReplyDialog" style="
- background:#111216;color:#eee;border:1px solid #087a48;
- border-radius:18px;padding:24px;width:90%;max-width:420px;
-">
- <h2>💬 Auto Reply Settings</h2>
-
- <label>📝 Your Auto Reply Message</label>
- <textarea id="autoReplyText" maxlength="500"
- placeholder="Write your automatic reply..."
- style="width:100%;min-height:120px;padding:14px;background:#202127;color:white;border:1px solid #303139;border-radius:12px;resize:vertical"></textarea>
-
- <p class="small">Maximum 500 characters.</p>
-
- <button class="green-btn" style="margin-top:15px"
- onclick="saveAutoReplySettings()">Save Settings</button>
-
- <button class="dark-btn" style="width:100%;margin-top:10px"
- onclick="document.getElementById('autoReplyDialog').close()">Close</button>
-</dialog>
-
-<script>
-function loadAutoReplySettings(){
- document.getElementById("autoReplyText").value =
-  localStorage.getItem("king_reigns_auto_reply_text") || "";
-}
-
-function saveAutoReplySettings(){
- const message = document.getElementById("autoReplyText").value.trim();
-
- localStorage.setItem("king_reigns_auto_reply_text", message);
-
- alert("Auto Reply settings saved in this browser!");
- document.getElementById("autoReplyDialog").close();
-}
-
-loadAutoReplySettings();
-</script>
-
-<dialog id="welcomeDialog" style="
- background:#111216;color:#eee;border:1px solid #087a48;
- border-radius:18px;padding:24px;width:90%;max-width:420px;
-">
- <h2>👋 Welcome Message Settings</h2>
-
- <label>📝 Welcome Message</label>
- <textarea id="welcomeText" maxlength="500"
- placeholder="Write your welcome message..."
- style="width:100%;min-height:130px;padding:14px;background:#202127;color:white;border:1px solid #303139;border-radius:12px;resize:vertical"></textarea>
-
- <p class="small">Maximum 500 characters.</p>
-
- <button class="green-btn" style="margin-top:15px"
- onclick="saveWelcomeSettings()">Save Settings</button>
-
- <button class="dark-btn" style="width:100%;margin-top:10px"
- onclick="document.getElementById('welcomeDialog').close()">Close</button>
-</dialog>
-
-<script>
-function loadWelcomeSettings(){
- document.getElementById("welcomeText").value =
-  localStorage.getItem("king_reigns_welcome_text") || "";
-}
-
-function saveWelcomeSettings(){
- const message = document.getElementById("welcomeText").value.trim();
- localStorage.setItem("king_reigns_welcome_text", message);
- alert("Welcome message saved in this browser!");
- document.getElementById("welcomeDialog").close();
-}
-
-loadWelcomeSettings();
-</script>
-
-<dialog id="antiLinkDialog" style="
- background:#111216;color:#eee;border:1px solid #087a48;
- border-radius:18px;padding:24px;width:90%;max-width:420px;
-">
- <h2>🔗 Anti-Link Settings</h2>
-
- <label>Link Management Mode</label>
- <select id="antiLinkMode" style="width:100%;padding:14px;background:#202127;color:white;border:1px solid #303139;border-radius:12px">
-  <option value="warn">Warn member</option>
-  <option value="notify">Notify admins</option>
-  <option value="review">Review manually</option>
- </select>
-
- <label>📝 Warning Message</label>
- <textarea id="antiLinkMessage" maxlength="300"
- placeholder="Please don't share links in this group."
- style="width:100%;min-height:100px;padding:14px;background:#202127;color:white;border:1px solid #303139;border-radius:12px;resize:vertical"></textarea>
-
- <button class="green-btn" style="margin-top:15px"
- onclick="saveAntiLinkSettings()">Save Settings</button>
-
- <button class="dark-btn" style="width:100%;margin-top:10px"
- onclick="document.getElementById('antiLinkDialog').close()">Close</button>
-</dialog>
-
-<script>
-function loadAntiLinkSettings(){
- document.getElementById("antiLinkMode").value =
-  localStorage.getItem("king_reigns_antilink_mode") || "warn";
-
- document.getElementById("antiLinkMessage").value =
-  localStorage.getItem("king_reigns_antilink_message") ||
-  "Please don't share links in this group.";
-}
-
-function saveAntiLinkSettings(){
- localStorage.setItem(
-  "king_reigns_antilink_mode",
-  document.getElementById("antiLinkMode").value
- );
-
- localStorage.setItem(
-  "king_reigns_antilink_message",
-  document.getElementById("antiLinkMessage").value.trim()
- );
-
- alert("Anti-Link settings saved in this browser!");
- document.getElementById("antiLinkDialog").close();
-}
-
-loadAntiLinkSettings();
-</script>
-
-<dialog id="antiSpamDialog" style="
- background:#111216;color:#eee;border:1px solid #087a48;
- border-radius:18px;padding:24px;width:90%;max-width:420px;
-">
- <h2>🛡️ Anti-Spam Settings</h2>
-
- <label>Repeated Message Limit</label>
- <select id="spamLimit" style="width:100%;padding:14px;background:#202127;color:white;border:1px solid #303139;border-radius:12px">
-  <option value="3">3 repeated messages</option>
-  <option value="5">5 repeated messages</option>
-  <option value="7">7 repeated messages</option>
- </select>
-
- <label>⏱️ Detection Period</label>
- <select id="spamPeriod" style="width:100%;padding:14px;background:#202127;color:white;border:1px solid #303139;border-radius:12px">
-  <option value="10">10 seconds</option>
-  <option value="20">20 seconds</option>
-  <option value="30">30 seconds</option>
- </select>
-
- <label>📝 Warning Message</label>
- <textarea id="spamMessage" maxlength="300"
- placeholder="Please avoid sending repeated messages."
- style="width:100%;min-height:90px;padding:14px;background:#202127;color:white;border:1px solid #303139;border-radius:12px;resize:vertical"></textarea>
-
- <button class="green-btn" style="margin-top:15px"
- onclick="saveAntiSpamSettings()">Save Settings</button>
-
- <button class="dark-btn" style="width:100%;margin-top:10px"
- onclick="document.getElementById('antiSpamDialog').close()">Close</button>
-</dialog>
-
-<script>
-function loadAntiSpamSettings(){
- document.getElementById("spamLimit").value =
-  localStorage.getItem("king_reigns_spam_limit") || "3";
-
- document.getElementById("spamPeriod").value =
-  localStorage.getItem("king_reigns_spam_period") || "10";
-
- document.getElementById("spamMessage").value =
-  localStorage.getItem("king_reigns_spam_message") ||
-  "Please avoid sending repeated messages.";
-}
-
-function saveAntiSpamSettings(){
- localStorage.setItem(
-  "king_reigns_spam_limit",
-  document.getElementById("spamLimit").value
- );
-
- localStorage.setItem(
-  "king_reigns_spam_period",
-  document.getElementById("spamPeriod").value
- );
-
- localStorage.setItem(
-  "king_reigns_spam_message",
-  document.getElementById("spamMessage").value.trim()
- );
-
- alert("Anti-Spam settings saved in this browser!");
- document.getElementById("antiSpamDialog").close();
-}
-
-loadAntiSpamSettings();
-</script>
-
-<dialog id="serverDialog" style="
- background:#111216;
- color:#eee;
- border:1px solid #087a48;
- border-radius:18px;
- padding:25px;
- width:85%;
- max-width:380px;
-">
- <h2>👑 Select Server</h2>
- <p style="color:#aaa">Choose an available server.</p>
- <button class="green-btn" onclick="document.getElementById('serverDialog').close()">
- 🟢 Server 1 — Active
- </button>
- <button class="dark-btn" style="width:100%;margin-top:12px"
- onclick="document.getElementById('serverDialog').close()">
- Close
- </button>
-</dialog>
 </main>
-
-<footer>
- 👑 KING REIGNS BOT © 2026
-</footer>
-
-
+</div>
+<script src="/api-config.js"></script>
 <script>
+(() => {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const categories = ["All","Media","AI","Group","Greetings","Downloads","Administration"];
+  const commands = [
+    {name:".menu", description:"Show the current KING ISRAR REIGNS CYBERY bot menu.", category:"Administration"},
+    {name:".help", description:"Show the current bot help menu.", category:"Administration"},
+    {name:".ping", description:"Check whether the connected bot responds.", category:"Administration"},
+    {name:".time", description:"Get the current time in Afghanistan.", category:"Administration"},
+    {name:".date", description:"Get today's date in Afghanistan.", category:"Administration"}
+  ];
+  let selectedCategory = "All";
+  let activityTimer = null;
+  let statusTimer = null;
+  let knownActivity = new Set();
 
+  function setTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem("king-cybery-theme-luxury", theme); } catch {}
+    $("themeToggle").setAttribute("aria-label", theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
+  }
+  try {
+    const savedTheme = localStorage.getItem("king-cybery-theme-luxury");
+    setTheme(savedTheme === "light" ? "light" : "dark");
+  } catch { setTheme("dark"); }
+  $("themeToggle").addEventListener("click", () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
 
-let authMode = "login";
-async function loadServerStatus() {
-    const statusEl = document.getElementById("serverStatus");
-
-    try {
-        const response = await fetch("/api/status", {
-            cache: "no-store"
-        });
-
-        const data = await response.json();
-
-        if (!response.ok || !data.success) {
-            throw new Error("Server offline");
-        }
-
-        statusEl.textContent = data.status;
-
-        document.getElementById("connectedUsers").textContent =
-            data.connectedUsers;
-
-        document.getElementById("userLimit").textContent =
-            data.userLimit;
-
-        document.getElementById("availableSlots").textContent =
-            data.availableSlots;
-    } catch (error) {
-        statusEl.textContent = "Offline";
-    }
-}
-
-
-async function loadMySession() {
-    const phoneEl = document.getElementById("mySessionPhone");
-    const statusEl = document.getElementById("mySessionStatus");
-
-    try {
-        const response = await fetch("/api/my-session", {
-            credentials: "same-origin",
-            cache: "no-store"
-        });
-
-        const data = await response.json();
-
-        if (!response.ok || !data.success) {
-            throw new Error(data.message || "Could not load session");
-        }
-
-        if (!data.hasSession) {
-            phoneEl.textContent = "No WhatsApp account connected yet.";
-            statusEl.textContent = "";
-            return;
-        }
-
-        phoneEl.textContent = "WhatsApp: " + data.session.phone;
-        statusEl.textContent = "Connection: " + data.session.status;
-    } catch (error) {
-        phoneEl.textContent = "Session status unavailable.";
-        statusEl.textContent = "";
-    }
-}
-
-loadServerStatus();
-
-
-
-async function connectBot() {
-    const phone = document.getElementById("phone").value.trim();
-    const box = document.getElementById("code");
-
-    if (!/^\+?[0-9]{8,15}$/.test(phone)) {
-        box.textContent = "Enter a valid phone number.";
-        return;
-    }
-
-    if (!document.getElementById("consent").checked) {
-        box.textContent = "Please confirm account ownership.";
-        return;
-    }
-
-    box.textContent = "Requesting pairing code...";
-
-    try {
-        const response = await fetch("/api/pair", {
-            method: "POST",
-            headers: {"Content-Type": "application/json"},
-            credentials: "same-origin",
-            body: JSON.stringify({
-                phone: phone,
-                consent: true
-            })
-        });
-
-        const rawResponse = await response.text();
-        let data;
-
-        try {
-            data = JSON.parse(rawResponse);
-        } catch {
-            data = {
-                success: false,
-                message: response.status === 429
-                    ? "Too many requests. Please wait before trying again."
-                    : "Server returned an invalid response. Please try again."
-            };
-        }
-
-        if (!response.ok || !data.success) {
-            throw new Error(data.message || "Pairing failed");
-        }
-
-        box.textContent = "Pairing Code: " + data.code;
-
-
-
-    } catch (error) {
-        box.textContent = error.message;
-    }
-}
-</script>
-
-
-<script>
-document.querySelectorAll("[data-feature]").forEach((toggle) => {
-    const key = "king_reigns_" + toggle.dataset.feature;
-
-    toggle.checked = localStorage.getItem(key) === "true";
-
-    toggle.addEventListener("change", () => {
-        localStorage.setItem(key, toggle.checked);
+  async function api(path, options = {}) {
+    const response = await fetch(window.kingIsrarApiUrl(path), {
+      credentials: "include",
+      cache: "no-store",
+      ...options
     });
-});
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) {
+      const error = new Error(data.message || "The service could not complete this request.");
+      error.status = response.status;
+      throw error;
+    }
+    return data;
+  }
+
+  function setPill(element, label, kind = "") {
+    element.className = "status-pill" + (kind ? " " + kind : "");
+    element.replaceChildren();
+    const dot = document.createElement("i");
+    dot.className = "dot" + (kind === "good" ? " online" : "");
+    const text = document.createElement("span");
+    text.textContent = label;
+    element.append(dot, text);
+  }
+
+  async function refreshHealth() {
+    const started = performance.now();
+    try {
+      const data = await api("/api/status");
+      const elapsed = Math.max(0, Math.round(performance.now() - started));
+      $("serverStatus").textContent = "Online";
+      $("serverLatency").textContent = "This instance · " + elapsed + " ms";
+      $("deviceLatency").textContent = elapsed + " ms";
+      $("developerApiStatus").textContent = "Online";
+      $("sideApiText").textContent = "Connected to this instance";
+      $("sideApiDot").classList.add("online");
+      $("connectedSessions").textContent = String(data.connectedSessions ?? 0);
+      $("pendingSessions").textContent = String(data.pendingSessions ?? 0);
+      if (data.capacity?.configured) {
+        $("capacityValue").textContent = String(data.capacity.limit);
+        $("capacityFoot").textContent = Number.isFinite(data.capacity.available)
+          ? data.capacity.available + " available slots"
+          : "Configured session capacity";
+      } else {
+        $("capacityValue").textContent = "Not configured";
+        $("capacityFoot").textContent = "Existing safety guard remains active";
+      }
+      const clusterReady = data.clusterConfigured === true;
+      $("clusterStatus").textContent = clusterReady
+        ? "Configured cluster status is supplied by the backend."
+        : "One local Baileys instance; cluster selection and failover are not configured.";
+      $("clusterDot").classList.toggle("online", clusterReady);
+    } catch {
+      $("serverStatus").textContent = "Offline";
+      $("serverLatency").textContent = "The health endpoint did not respond.";
+      $("deviceLatency").textContent = "Unavailable";
+      $("developerApiStatus").textContent = "Offline";
+      $("sideApiText").textContent = "Service unavailable";
+      $("sideApiDot").classList.remove("online");
+      $("connectedSessions").textContent = "—";
+      $("pendingSessions").textContent = "—";
+      $("capacityValue").textContent = "Unavailable";
+      $("capacityFoot").textContent = "No live capacity reading";
+    }
+  }
+
+  const statusLabels = {
+    WAITING:"Waiting for WhatsApp confirmation",
+    CONNECTED:"Connected",
+    CONNECTING:"Connecting",
+    DISCONNECTED:"Disconnected",
+    EXPIRED:"Pairing request expired",
+    LOGGED_OUT:"WhatsApp logged out",
+    BAD_SESSION:"Session needs to be linked again",
+    CONNECTION_REPLACED:"Connection replaced",
+    NOT_CONNECTED:"Not connected",
+    PAIRING_FAILED:"Pairing failed",
+    FAILED:"Session failed — reconnect or pair again"
+  };
+  function renderPairState(status) {
+    const label = statusLabels[status] || status.replaceAll("_", " ").toLowerCase();
+    const good = status === "CONNECTED";
+    const bad = ["EXPIRED","LOGGED_OUT","BAD_SESSION","DISCONNECTED","CONNECTION_REPLACED","PAIRING_FAILED","FAILED"].includes(status);
+    setPill($("pairStatus"), label, good ? "good" : bad ? "bad" : "");
+    if (good) {
+      $("pairResultTitle").textContent = "WhatsApp is connected";
+      $("pairResultCopy").textContent = "The service confirmed the linked session.";
+      $("pairCode").hidden = true;
+    }
+    if (status === "EXPIRED") {
+      $("pairCode").hidden = true;
+    }
+  }
+
+  async function refreshPairStatus() {
+    try {
+      const data = await api("/api/pair/status");
+      renderPairState(data.status || "NOT_CONNECTED");
+      $("accountStatus").textContent = data.hasSession ? "WhatsApp session" : "Browser session";
+      $("sessionActions").hidden = data.hasSession !== true;
+      const disconnected = ["DISCONNECTED","LOGGED_OUT","BAD_SESSION","CONNECTION_REPLACED","FAILED"].includes(data.status);
+      $("disconnectSession").hidden = disconnected;
+      $("reconnectSession").hidden = !disconnected;
+      const shouldPoll = data.hasSession === true || ["WAITING","CONNECTING"].includes(data.status);
+      if (shouldPoll && !statusTimer) statusTimer = setInterval(refreshPairStatus, 10000);
+      if (!shouldPoll && statusTimer) {
+        clearInterval(statusTimer);
+        statusTimer = null;
+      }
+    } catch (error) {
+      if (error.status === 401) {
+        renderPairState("NOT_CONNECTED");
+        $("accountStatus").textContent = "Browser session";
+        if (statusTimer) clearInterval(statusTimer);
+        statusTimer = null;
+      }
+    }
+  }
+
+  async function runSessionAction(action) {
+    const disconnect = $("disconnectSession");
+    const reconnect = $("reconnectSession");
+    disconnect.disabled = true;
+    reconnect.disabled = true;
+    try {
+      const data = await api("/api/pair/" + action, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: "{}"
+      });
+      renderPairState(data.status || "DISCONNECTED");
+      await refreshPairStatus();
+      refreshActivity();
+    } catch (error) {
+      $("pairResult").hidden = false;
+      $("pairResultTitle").textContent = action === "disconnect" ? "Disconnect failed" : "Reconnect failed";
+      $("pairResultCopy").textContent = error.message || "The session action could not be completed.";
+    } finally {
+      disconnect.disabled = false;
+      reconnect.disabled = false;
+    }
+  }
+  $("disconnectSession").addEventListener("click", () => runSessionAction("disconnect"));
+  $("reconnectSession").addEventListener("click", () => runSessionAction("reconnect"));
+
+  $("pairForm").addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const phone = $("phone").value.trim();
+    const consent = $("consent").checked;
+    if (!consent) {
+      $("pairResult").hidden = false;
+      $("pairResultTitle").textContent = "Confirm account ownership";
+      $("pairResultCopy").textContent = "Confirm that you own or are authorized to manage this WhatsApp account.";
+      return;
+    }
+    const customPairingCode = $("customCode").value.trim();
+    if (customPairingCode && !/^[A-Za-z0-9]{8}$/.test(customPairingCode)) {
+      $("pairResult").hidden = false;
+      $("pairResultTitle").textContent = "Check the custom code";
+      $("pairResultCopy").textContent = "Enter exactly 8 letters or numbers, or leave the field empty.";
+      $("customCode").focus();
+      return;
+    }
+
+    const submit = $("pairSubmit");
+    submit.disabled = true;
+    submit.textContent = "Requesting code…";
+    $("pairResult").hidden = false;
+    $("pairResultTitle").textContent = "Contacting WhatsApp";
+    $("pairResultCopy").textContent = "The backend will return a pairing credential only after Baileys creates it.";
+    $("pairCode").hidden = true;
+
+    try {
+      const data = await api("/api/pair", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ phone, consent: true, mode: "code", customPairingCode: customPairingCode || undefined })
+      });
+      if (data.alreadyConnected) {
+        $("pairResultTitle").textContent = "This account already has a saved connection";
+        $("pairResultCopy").textContent = "Checking its current live state…";
+      } else if (data.mode === "code" && typeof data.code === "string" && data.code.length > 0) {
+        $("pairResultTitle").textContent = "Enter the pairing code in WhatsApp";
+        $("pairResultCopy").textContent = "Open Linked devices and choose “Link with phone number”.";
+        $("codeValue").textContent = data.code;
+        $("pairCode").hidden = false;
+      } else {
+        throw new Error("WhatsApp did not return a valid pairing credential.");
+      }
+      await refreshPairStatus();
+      refreshActivity();
+    } catch (error) {
+      $("pairResultTitle").textContent = "Pairing request failed";
+      $("pairResultCopy").textContent = error.message || "Please check the number and try again.";
+      renderPairState("DISCONNECTED");
+    } finally {
+      submit.disabled = false;
+      submit.textContent = "Request pairing code";
+    }
+  });
+
+  $("copyCode").addEventListener("click", async () => {
+    const value = $("codeValue").textContent;
+    try {
+      await navigator.clipboard.writeText(value);
+      $("copyCode").textContent = "Copied";
+    } catch {
+      const field = document.createElement("textarea");
+      field.value = value;
+      field.style.position = "fixed";
+      field.style.opacity = "0";
+      document.body.append(field);
+      field.select();
+      const copied = document.execCommand("copy");
+      field.remove();
+      $("copyCode").textContent = copied ? "Copied" : "Copy unavailable";
+    }
+    setTimeout(() => { $("copyCode").textContent = "Copy"; }, 1800);
+  });
+
+  function renderCommands() {
+    const search = $("commandSearch").value.trim().toLowerCase();
+    const available = commands.filter(command => {
+      const matchesCategory = selectedCategory === "All" || command.category === selectedCategory;
+      return matchesCategory && (command.name + " " + command.description).toLowerCase().includes(search);
+    });
+    const list = $("commandList");
+    list.replaceChildren();
+    for (const command of available) {
+      const card = document.createElement("article");
+      card.className = "command-card";
+      const top = document.createElement("div");
+      top.className = "command-top";
+      const name = document.createElement("code");
+      name.className = "command-code";
+      name.textContent = command.name;
+      const category = document.createElement("span");
+      category.className = "command-category";
+      category.textContent = command.category;
+      top.append(name, category);
+      const desc = document.createElement("p");
+      desc.className = "command-desc";
+      desc.textContent = command.description;
+      const copy = document.createElement("button");
+      copy.className = "copy-btn";
+      copy.type = "button";
+      copy.textContent = "Copy command";
+      copy.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(command.name);
+          copy.textContent = "Copied";
+        } catch { copy.textContent = "Copy unavailable"; }
+        setTimeout(() => { copy.textContent = "Copy command"; }, 1500);
+      });
+      card.append(top, desc, copy);
+      list.append(card);
+    }
+    $("commandEmpty").hidden = available.length > 0;
+  }
+
+  const filters = $("commandFilters");
+  for (const category of categories) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "filter-btn" + (category === selectedCategory ? " active" : "");
+    button.textContent = category;
+    button.setAttribute("aria-pressed", String(category === selectedCategory));
+    button.addEventListener("click", () => {
+      selectedCategory = category;
+      filters.querySelectorAll("button").forEach(item => {
+        const active = item.textContent === category;
+        item.classList.toggle("active", active);
+        item.setAttribute("aria-pressed", String(active));
+      });
+      renderCommands();
+    });
+    filters.append(button);
+  }
+  $("commandSearch").addEventListener("input", renderCommands);
+  renderCommands();
+
+  function renderActivity(events) {
+    const feed = $("activityFeed");
+    feed.replaceChildren();
+    const unique = [];
+    const nextKnown = new Set();
+    for (const event of events) {
+      const key = [event.time,event.event,event.status || ""].join("|");
+      if (nextKnown.has(key)) continue;
+      nextKnown.add(key);
+      unique.push(event);
+    }
+    knownActivity = nextKnown;
+    $("activityEmpty").hidden = unique.length > 0;
+    for (const event of unique.slice(-20).reverse()) {
+      const row = document.createElement("div");
+      row.className = "activity-item";
+      const mark = document.createElement("i");
+      mark.className = "activity-mark";
+      const content = document.createElement("div");
+      const label = document.createElement("div");
+      label.className = "activity-name";
+      label.textContent = String(event.event || "ACTIVITY").replaceAll("_", " ").toLowerCase().replace(/\b\w/g, c => c.toUpperCase());
+      const meta = document.createElement("div");
+      meta.className = "activity-meta";
+      meta.textContent = event.status ? "State: " + String(event.status).replaceAll("_", " ").toLowerCase() : "Service event";
+      content.append(label, meta);
+      const time = document.createElement("time");
+      time.className = "activity-time";
+      const date = new Date(event.time);
+      time.dateTime = Number.isNaN(date.getTime()) ? "" : date.toISOString();
+      time.textContent = Number.isNaN(date.getTime()) ? "" : date.toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"});
+      row.append(mark, content, time);
+      feed.append(row);
+    }
+  }
+
+  async function refreshActivity() {
+    try {
+      const data = await api("/api/activity");
+      renderActivity(Array.isArray(data.events) ? data.events : []);
+      setPill($("activityLive"), "Live · refreshes every 15s", "good");
+    } catch (error) {
+      if (error.status === 401) {
+        $("activityEmpty").textContent = "Activity will appear after your first connection request.";
+      }
+      setPill($("activityLive"), "Activity unavailable");
+    }
+  }
+
+  function deviceInfo() {
+    const ua = navigator.userAgent || "";
+    let browser = "Browser not identified";
+    if (/Edg\//.test(ua)) browser = "Microsoft Edge";
+    else if (/Firefox\//.test(ua)) browser = "Mozilla Firefox";
+    else if (/Chrome\//.test(ua) && !/Edg\//.test(ua)) browser = "Google Chrome";
+    else if (/Safari\//.test(ua) && !/Chrome\//.test(ua)) browser = "Safari";
+    $("deviceBrowser").textContent = browser;
+    $("devicePlatform").textContent = navigator.userAgentData?.platform || navigator.platform || "Not shared";
+    $("deviceScreen").textContent = window.screen ? window.screen.width + " × " + window.screen.height : "Unavailable";
+    $("deviceNetwork").textContent = navigator.onLine === false ? "Offline" : (navigator.connection?.effectiveType || "Online; detail unavailable");
+    window.addEventListener("online", () => { $("deviceNetwork").textContent = navigator.connection?.effectiveType || "Online; detail unavailable"; });
+    window.addEventListener("offline", () => { $("deviceNetwork").textContent = "Offline"; });
+    if (typeof navigator.getBattery === "function") {
+      navigator.getBattery().then(battery => {
+        const update = () => $("deviceBattery").textContent = Math.round(battery.level * 100) + "%" + (battery.charging ? " · charging" : "");
+        update();
+        battery.addEventListener("levelchange", update);
+        battery.addEventListener("chargingchange", update);
+      }).catch(() => { $("deviceBattery").textContent = "Not available"; });
+    }
+  }
+
+  document.querySelectorAll("[data-nav]").forEach(link => link.addEventListener("click", () => {
+    document.querySelectorAll("[data-nav]").forEach(item => item.classList.toggle("active", item === link));
+  }));
+  deviceInfo();
+  refreshHealth();
+  refreshPairStatus();
+  refreshActivity();
+  setInterval(refreshHealth, 30000);
+  activityTimer = setInterval(refreshActivity, 15000);
+})();
 </script>
 </body>
 </html>

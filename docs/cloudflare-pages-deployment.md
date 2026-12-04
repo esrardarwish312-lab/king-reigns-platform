@@ -13,7 +13,7 @@ This project builds only a static Pages artifact. It does not include Express, B
 - Build command: `node scripts/build-pages.js`.
 - Build output directory: `pages-dist`.
 - Build environment variable `SKIP_DEPENDENCY_INSTALL`: `1` (the script uses Node built-ins only; do not install the backend's Baileys dependencies in the Pages build).
-- Build environment variable `KING_ISRAR_API_BASE_URL`: the real stable HTTPS backend origin, set separately for Preview and Production. It is public browser configuration, not a secret. The build rejects missing values and URLs containing credentials, paths, queries, or fragments.
+- No backend URL or backend secret is required for the static frontend build. The generated API configuration stays empty, so Pages serves the homepage and bot portal without depending on the WhatsApp backend; API-backed live status, authentication, and actions remain unavailable until separately configured in a future approved change.
 
 With Pages Git integration, Cloudflare deploys the selected production branch on each push and creates previews for other branches. Git integration must be chosen when creating the project; Cloudflare documents that Direct Upload projects cannot later be converted to Git integration. Connect the GitHub App only to this repository. The Pages source and build configuration are committed to `main`; remaining local backend changes are not included in the Pages artifact or this deployment setup.
 
@@ -21,13 +21,13 @@ Cloudflare Pages can provide a stable `*.pages.dev` URL independent of this phon
 
 ### Local artifact check
 
-For a local build check, set the variable to a currently reachable HTTPS backend origin, then run:
+For a local backend-independent build check, leave backend environment variables unset and run:
 
 ```sh
 node scripts/build-pages.js
 ```
 
-Inspect only `pages-dist/`. It must contain the three reviewed frontend assets, `_headers`, and `_redirects`. The build rejects missing, non-HTTPS, reserved placeholder, local, Quick Tunnel, path-bearing, credential-bearing, query-bearing, or fragment-bearing values. `pages-dist/` is Git-ignored; the build refuses to overwrite an existing artifact.
+Inspect only `pages-dist/`. It must contain the three reviewed frontend assets, `_headers`, and `_redirects`. The API configuration remains blank regardless of backend environment variables, so no backend address or secret is embedded. `pages-dist/` is Git-ignored; the build refuses to overwrite an existing artifact.
 
 ## Browser-to-backend security
 
